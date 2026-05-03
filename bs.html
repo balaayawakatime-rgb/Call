@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini App</title>
+</head>
+
+<body>
+  <h2>Hello Telegram 👋</h2>
+  <button onclick="sendMessage()">Click Me</button>
+
+  <!-- ✅ THIS IS THE JAVASCRIPT PART -->
+  <script>
+    function sendMessage() {
+      Telegram.WebApp.sendData("Hello from my mini app!");
+    }
+
+    Telegram.WebApp.ready();
+  </script>
+</body>
+</html>
